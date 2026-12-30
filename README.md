@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.** [Disclaimer](DISCLAIMER.md) · Kaspa Testnet-10 only; tKAS has no value.
 >
 > **This is a pre-run. Pre-run 31.** It is not the Wednesday run. It is not the Tuesday run. It is not pre-run 1 to 30, and it does not edit their repos. A read does not start a runner.
@@ -18,3 +22,12 @@
 | Status | done (opened 2026-11-14T10:59:28Z, return 2026-11-14T11:06:36Z) |
 
 Plan, lock, and the prediction are in [plan/PLAN.md](plan/PLAN.md), [locks/LOCKED.md](locks/LOCKED.md), and [plan/PREDICTIONS.md](plan/PREDICTIONS.md). Written before any submit, and not edited after. The count is [counts/EDGES.md](counts/EDGES.md). Lessons: [logs/LESSONS.md](logs/LESSONS.md). The prediction held. The first 462-input submit was rejected for a sequence lock; the retry of the same count was accepted and landed. 463 inputs were rejected at transient mass 1,000,664, the number the node named.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
